@@ -2,14 +2,12 @@ import React, { useEffect, useState } from "react";
 import { INIT_CODE } from "../utils/constants";
 import { useDebouncedCallback } from "use-debounce";
 import styles from "../../styles/Home.module.css";
-import AceEditor from "react-ace";
+import AceEditor, { type IAceEditorProps } from "react-ace";
 // @ts-ignore
 import lebab from "lebab";
 import "ace-builds/src-noconflict/mode-javascript";
 import "ace-builds/src-noconflict/theme-dracula";
 import "ace-builds/src-noconflict/ext-language_tools";
-
-import type { IAceEditorProps } from "react-ace/src/ace";
 
 interface ITranspiled {
   code: string;
