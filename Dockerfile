@@ -1,5 +1,5 @@
 # Install dependencies only when needed
-FROM node:26.12.1-alpine AS base
+FROM node:26.15.1-alpine AS base
 RUN npm install --global yarn@1.22.22
 
 FROM base AS builder
